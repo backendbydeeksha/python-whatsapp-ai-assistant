@@ -1,0 +1,11 @@
+cat > .gitignore << 'EOF'
+__pycache__/
+*.pyc
+env/
+env*/
+.venv/
+last_replied.txt
+chat_history.json
+.env
+.DS_Store
+EOF
